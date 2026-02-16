@@ -58,12 +58,4 @@ RPROMPT='⎇ ${vcs_info_msg_0_}'
 # Add Go to path
 path+=('/usr/local/go/bin')
 
-# Install Ruby Gems to ~/gems
-export GEM_HOME="$HOME/gems"
-path+=('$HOME/gems/bin')
-
 export path
-
-#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
-export SDKMAN_DIR="$HOME/.sdkman"
-[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
