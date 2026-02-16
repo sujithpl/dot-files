@@ -1,10 +1,6 @@
 # General
 alias ll='ls -la'
 
-# Folders
-alias cdsp='cd ~/Projects/sujithpl.github.io'
-alias cdds='cd ~/Projects/diligentse-website'
-
 # Git
 alias gst='git status'
 alias glo='git log --oneline --decorate'
